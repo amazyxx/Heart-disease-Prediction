@@ -1,1 +1,2 @@
 # Heart-disease-Prediction
+This project focused on predicting the presence of heart disease using patient medical and lifestyle data. The dataset included clinical features such as age, blood pressure, cholesterol level, diabetes status, chest pain type and exercise-related indicators. The main goal was to explore the data, prepare it properly and apply different machine learning models to identify patients at risk of heart disease.
